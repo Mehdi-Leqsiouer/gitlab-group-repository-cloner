@@ -8,7 +8,7 @@ import sys
 import gitlab
 from pathlib import Path
 import subprocess
-IMPORT OS
+import os
 
 # ============================================================================
 # CONFIGURATION
